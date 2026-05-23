@@ -1,0 +1,3 @@
+batch_name,raw_dir,processed_dir,material,temperature_C,aging_time_label,aging_time_h,scale_um_per_pixel,bottom_crop,bright_threshold,threshold_operator,min_area_um2,gaussian_sigma,closing_radius_px,min_hole_area_um2
+2205_3hrs_850C,data_example/2205_3hrs_850C,data_example/processed/2205_3hrs_850C,2205 DSS,850,3 h,3,0.1083,75,180,gt,0.1,0.6,1,0.02
+2205_17hrs_850C,data_example/2205_17hrs_850C,data_example/processed/2205_17hrs_850C,2205 DSS,851,17 h,17,0.1083,75,190,gt,0.1,0.6,1,0.02
